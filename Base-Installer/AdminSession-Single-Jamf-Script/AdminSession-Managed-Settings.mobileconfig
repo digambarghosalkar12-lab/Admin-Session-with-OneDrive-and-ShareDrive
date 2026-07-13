@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key><string>com.company.adminsession</string>
+      <key>PayloadVersion</key><integer>1</integer>
+      <key>PayloadIdentifier</key><string>com.company.adminsession.settings</string>
+      <key>PayloadUUID</key><string>2C51BD21-3594-4BD3-A6D6-A836CB2FD8F8</string>
+      <key>PayloadDisplayName</key><string>Admin Session Managed Settings</string>
+
+      <key>Enabled</key><true/>
+      <key>AdminDurationSeconds</key><integer>900</integer>
+      <key>MaximumSessionSeconds</key><integer>1800</integer>
+      <key>SegmentDurationSeconds</key><integer>60</integer>
+      <key>FramesPerSecond</key><integer>10</integer>
+      <key>TenantID</key><string>REPLACE-TENANT-ID</string>
+      <key>ClientID</key><string>REPLACE-CLIENT-ID</string>
+      <key>ClientSecret</key><string>REPLACE-LAB-ONLY-SECRET</string>
+      <key>DriveID</key><string>REPLACE-SHAREPOINT-DRIVE-ID</string>
+      <key>DestinationFolder</key><string>AdminSessionRecordings</string>
+    </dict>
+  </array>
+
+  <key>PayloadType</key><string>Configuration</string>
+  <key>PayloadVersion</key><integer>1</integer>
+  <key>PayloadIdentifier</key><string>com.company.adminsession.profile</string>
+  <key>PayloadUUID</key><string>E944611C-0476-4149-AC84-9A842B184525</string>
+  <key>PayloadDisplayName</key><string>Admin Session</string>
+  <key>PayloadOrganization</key><string>REPLACE-ORGANIZATION</string>
+  <key>PayloadRemovalDisallowed</key><true/>
+  <key>PayloadScope</key><string>System</string>
+</dict>
+</plist>
