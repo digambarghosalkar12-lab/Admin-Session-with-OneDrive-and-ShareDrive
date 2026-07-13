@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="820" viewBox="0 0 1500 820">
+<defs>
+ <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fafc"/><stop offset="1" stop-color="#e7eff8"/></linearGradient>
+ <marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12z" fill="#4f78a8"/></marker>
+</defs>
+<rect width="1500" height="820" rx="30" fill="url(#g)"/>
+<text x="70" y="72" font-family="Arial" font-size="39" font-weight="700" fill="#14263d">Launch Validation and Guided Remediation</text>
+<text x="70" y="110" font-family="Arial" font-size="21" fill="#536b86">No critical validation pass means no administrator access.</text>
+
+<g font-family="Arial">
+<rect x="80" y="180" width="290" height="95" rx="20" fill="#fff" stroke="#5b84b5" stroke-width="3"/>
+<text x="225" y="220" text-anchor="middle" font-size="24" font-weight="700" fill="#17324f">User launches app</text>
+<text x="225" y="251" text-anchor="middle" font-size="18" fill="#5b6c80">From Jamf Self Service</text>
+
+<rect x="500" y="155" width="500" height="145" rx="20" fill="#fff" stroke="#5b84b5" stroke-width="3"/>
+<text x="750" y="198" text-anchor="middle" font-size="25" font-weight="700" fill="#17324f">Mandatory preflight checks</text>
+<text x="540" y="237" font-size="18" fill="#536b86">OneDrive • Shared folder • Write test • Screen recording</text>
+<text x="540" y="268" font-size="18" fill="#536b86">External displays • Disk • Watchdog • Queue health</text>
+
+<rect x="1130" y="180" width="290" height="95" rx="20" fill="#fff" stroke="#5b84b5" stroke-width="3"/>
+<text x="1275" y="220" text-anchor="middle" font-size="24" font-weight="700" fill="#17324f">All checks pass?</text>
+
+<rect x="220" y="420" width="330" height="150" rx="22" fill="#fff4e5" stroke="#dd9638" stroke-width="3"/>
+<text x="385" y="464" text-anchor="middle" font-size="26" font-weight="700" fill="#7a4814">User action required</text>
+<text x="260" y="505" font-size="19" fill="#76512a">Launch OneDrive</text>
+<text x="260" y="535" font-size="19" fill="#76512a">Resume sync / sign in</text>
+<text x="260" y="565" font-size="19" fill="#76512a">Disconnect monitor</text>
+
+<rect x="610" y="420" width="330" height="150" rx="22" fill="#ffecee" stroke="#db6672" stroke-width="3"/>
+<text x="775" y="464" text-anchor="middle" font-size="26" font-weight="700" fill="#802832">IT action required</text>
+<text x="650" y="505" font-size="19" fill="#7b3e45">Missing profile</text>
+<text x="650" y="535" font-size="19" fill="#7b3e45">Watchdog unavailable</text>
+<text x="650" y="565" font-size="19" fill="#7b3e45">SharePoint permission failure</text>
+
+<rect x="1000" y="420" width="330" height="150" rx="22" fill="#e9f8f0" stroke="#48a77a" stroke-width="3"/>
+<text x="1165" y="464" text-anchor="middle" font-size="26" font-weight="700" fill="#1f6648">Ready to start</text>
+<text x="1040" y="512" font-size="19" fill="#346f57">Consent</text>
+<text x="1040" y="542" font-size="19" fill="#346f57">Recording readiness</text>
+<text x="1040" y="572" font-size="19" fill="#346f57">Temporary admin granted</text>
+</g>
+
+<line x1="370" y1="227" x2="500" y2="227" stroke="#4f78a8" stroke-width="5" marker-end="url(#a)"/>
+<line x1="1000" y1="227" x2="1130" y2="227" stroke="#4f78a8" stroke-width="5" marker-end="url(#a)"/>
+<line x1="1230" y1="275" x2="1165" y2="420" stroke="#4f78a8" stroke-width="5" marker-end="url(#a)"/>
+<line x1="1180" y1="275" x2="775" y2="420" stroke="#c06c75" stroke-width="4" marker-end="url(#a)"/>
+<line x1="1160" y1="275" x2="385" y2="420" stroke="#d29342" stroke-width="4" marker-end="url(#a)"/>
+<path d="M385 570 C385 710 750 700 750 300" fill="none" stroke="#4f78a8" stroke-width="4" stroke-dasharray="12 10" marker-end="url(#a)"/>
+<text x="540" y="700" font-family="Arial" font-size="20" fill="#536b86">Retry after remediation</text>
+</svg>

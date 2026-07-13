@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="760" viewBox="0 0 1500 760">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#081426"/><stop offset="1" stop-color="#102b4e"/>
+  </linearGradient>
+  <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".28"/></filter>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#83b5ff"/></marker>
+</defs>
+<rect width="1500" height="760" rx="32" fill="url(#bg)"/>
+<text x="70" y="78" fill="#f4f7fb" font-family="Arial" font-size="40" font-weight="700">Admin Session — OneDrive Architecture</text>
+<text x="70" y="118" fill="#a9bdd8" font-family="Arial" font-size="21">Temporary macOS admin access with transparent recording, validation and SharePoint sync</text>
+
+<g filter="url(#shadow)">
+<rect x="70" y="210" width="280" height="170" rx="26" fill="#142f55" stroke="#4389df" stroke-width="3"/>
+<text x="210" y="260" text-anchor="middle" fill="#fff" font-family="Arial" font-size="28" font-weight="700">Jamf Self Service</text>
+<text x="210" y="308" text-anchor="middle" fill="#c7d8ee" font-family="Arial" font-size="20">User starts approved</text>
+<text x="210" y="338" text-anchor="middle" fill="#c7d8ee" font-family="Arial" font-size="20">temporary admin session</text>
+
+<rect x="455" y="155" width="360" height="280" rx="26" fill="#17345c" stroke="#5ca0ef" stroke-width="3"/>
+<text x="635" y="205" text-anchor="middle" fill="#fff" font-family="Arial" font-size="28" font-weight="700">Admin Session.app</text>
+<text x="490" y="250" fill="#d5e3f4" font-family="Arial" font-size="19">✓ Launch validation</text>
+<text x="490" y="285" fill="#d5e3f4" font-family="Arial" font-size="19">✓ Guided remediation</text>
+<text x="490" y="320" fill="#d5e3f4" font-family="Arial" font-size="19">✓ 10 FPS screen recording</text>
+<text x="490" y="355" fill="#d5e3f4" font-family="Arial" font-size="19">✓ 60-second video segments</text>
+<text x="490" y="390" fill="#d5e3f4" font-family="Arial" font-size="19">✓ Visible user consent</text>
+
+<rect x="920" y="105" width="285" height="170" rx="26" fill="#153d39" stroke="#55bf97" stroke-width="3"/>
+<text x="1062" y="155" text-anchor="middle" fill="#fff" font-family="Arial" font-size="27" font-weight="700">Root Watchdog</text>
+<text x="1062" y="201" text-anchor="middle" fill="#d2eee5" font-family="Arial" font-size="19">Revoke admin at 15 min</text>
+<text x="1062" y="232" text-anchor="middle" fill="#d2eee5" font-family="Arial" font-size="19">Hard stop at 30 min</text>
+
+<rect x="920" y="335" width="285" height="170" rx="26" fill="#3a2d4e" stroke="#a77ee6" stroke-width="3"/>
+<text x="1062" y="385" text-anchor="middle" fill="#fff" font-family="Arial" font-size="27" font-weight="700">Protected Queue</text>
+<text x="1062" y="430" text-anchor="middle" fill="#eadff7" font-family="Arial" font-size="19">Root-owned recovery files</text>
+<text x="1062" y="462" text-anchor="middle" fill="#eadff7" font-family="Arial" font-size="19">Retry after failure</text>
+
+<rect x="1280" y="260" width="170" height="225" rx="26" fill="#3e321c" stroke="#e2b74e" stroke-width="3"/>
+<text x="1365" y="312" text-anchor="middle" fill="#fff" font-family="Arial" font-size="27" font-weight="700">OneDrive</text>
+<text x="1365" y="356" text-anchor="middle" fill="#f6e8bd" font-family="Arial" font-size="18">Logged-in</text>
+<text x="1365" y="384" text-anchor="middle" fill="#f6e8bd" font-family="Arial" font-size="18">M365 session</text>
+<text x="1365" y="429" text-anchor="middle" fill="#f6e8bd" font-family="Arial" font-size="18">Syncs to</text>
+<text x="1365" y="457" text-anchor="middle" fill="#f6e8bd" font-family="Arial" font-size="18">SharePoint</text>
+</g>
+
+<line x1="350" y1="295" x2="455" y2="295" stroke="#83b5ff" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="815" y1="230" x2="920" y2="190" stroke="#83b5ff" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="815" y1="360" x2="920" y2="410" stroke="#83b5ff" stroke-width="5" marker-end="url(#arrow)"/>
+<line x1="1205" y1="420" x2="1280" y2="390" stroke="#83b5ff" stroke-width="5" marker-end="url(#arrow)"/>
+
+<rect x="240" y="560" width="1020" height="120" rx="22" fill="#10243f" stroke="#315e93" stroke-width="2"/>
+<text x="750" y="605" text-anchor="middle" fill="#fff" font-family="Arial" font-size="25" font-weight="700">SharePoint session folder</text>
+<text x="750" y="645" text-anchor="middle" fill="#bcd0e8" font-family="monospace" font-size="22">YYYYMMDD_HHMMSS_LoggedInUser_ComputerSerialNumber</text>
+</svg>

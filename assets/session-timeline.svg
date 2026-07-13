@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520">
+<rect width="1500" height="520" rx="30" fill="#0e1d31"/>
+<text x="70" y="70" fill="#fff" font-family="Arial" font-size="38" font-weight="700">Session Timeline</text>
+<line x1="120" y1="270" x2="1380" y2="270" stroke="#527ba8" stroke-width="10" stroke-linecap="round"/>
+<g font-family="Arial">
+<circle cx="170" cy="270" r="28" fill="#5fa4ef"/><text x="170" y="190" text-anchor="middle" fill="#fff" font-size="25" font-weight="700">00:00</text>
+<text x="170" y="335" text-anchor="middle" fill="#c8d9eb" font-size="19">Validate</text>
+<text x="170" y="363" text-anchor="middle" fill="#c8d9eb" font-size="19">Consent</text>
+<text x="170" y="391" text-anchor="middle" fill="#c8d9eb" font-size="19">Start recording</text>
+
+<circle cx="750" cy="270" r="28" fill="#61c192"/><text x="750" y="190" text-anchor="middle" fill="#fff" font-size="25" font-weight="700">15:00</text>
+<text x="750" y="335" text-anchor="middle" fill="#c8d9eb" font-size="19">Revoke admin</text>
+<text x="750" y="363" text-anchor="middle" fill="#c8d9eb" font-size="19">Continue final copy</text>
+
+<circle cx="1330" cy="270" r="28" fill="#e2767e"/><text x="1330" y="190" text-anchor="middle" fill="#fff" font-size="25" font-weight="700">30:00</text>
+<text x="1330" y="335" text-anchor="middle" fill="#c8d9eb" font-size="19">Hard stop</text>
+<text x="1330" y="363" text-anchor="middle" fill="#c8d9eb" font-size="19">Finalize segment</text>
+<text x="1330" y="391" text-anchor="middle" fill="#c8d9eb" font-size="19">Uploader continues</text>
+</g>
+<text x="750" y="468" text-anchor="middle" fill="#8faccc" font-family="Arial" font-size="19">60-second native-resolution H.264 segments at 10 FPS • audio disabled</text>
+</svg>
