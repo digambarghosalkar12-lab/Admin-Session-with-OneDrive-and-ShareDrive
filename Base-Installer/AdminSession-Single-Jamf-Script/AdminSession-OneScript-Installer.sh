@@ -543,6 +543,7 @@ log "Compiling Swift application."
 "$SWIFTC" \
   -sdk "$SDK" \
   -target "$(uname -m)-apple-macos13.0" \
+  -parse-as-library \
   -O \
   -framework AppKit \
   -framework AVFoundation \
@@ -556,6 +557,7 @@ log "Compiling uploader."
 "$SWIFTC" \
   -sdk "$SDK" \
   -target "$(uname -m)-apple-macos13.0" \
+  -parse-as-library \
   -O \
   "$SRC/AdminSessionUploader.swift" \
   -o "$BUILD/AdminSessionUploader"

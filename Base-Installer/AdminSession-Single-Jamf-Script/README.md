@@ -61,3 +61,13 @@ requested endpoint-build model.
 The managed profile includes a Graph `ClientSecret` field for lab testing. Managed preferences
 are not a secure vault. Production should use an upload broker or another short-lived
 device-authentication design rather than placing a permanent Graph secret on every Mac.
+
+## Swift compiler fix
+
+Both embedded Swift executables use an `@main` entry point. The installer compiles them with
+`-parse-as-library` to prevent Swift from treating the source file as a top-level script.
+This fixes:
+
+```text
+'main' attribute cannot be used in a module that contains top-level code
+```
